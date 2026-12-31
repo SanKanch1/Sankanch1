@@ -1,3 +1,5 @@
+![GitHub Banner](github-banner.png.png)
+
 Hi there! 👋 I’m Sania A Kanchi
 
 <p align="center">

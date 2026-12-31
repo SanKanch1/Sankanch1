@@ -34,6 +34,10 @@ Hi there! 👋 I’m Sania A Kanchi
 
 ⭐ Thanks for visiting my profile!
 
+## 📈 My Contribution Graph
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sankanch1&theme=tokyo-night)
+
 
 ## 📊 GitHub Statistics
 

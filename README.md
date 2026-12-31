@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi there! 👋 I’m Sania A Kanchi
 
-<!--
-**SanKanch1/Sankanch1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 About Me
+
+* Currently pursuing BE in Computer Science Engineering.
+* Learning programming and web development.
+* Interested in software development and technology.
+* Always eager to learn new skills.
+
+💻 Technical Skills
+
+* C Programming
+* Java
+* Python
+* HTML
+* CSS
+* PHP
+* MySQL
+
+🎯 My Goals
+
+* Improve my programming skills.
+* Build real-world projects.
+* Contribute to open-source projects.
+* Become a skilled software developer.
+
+📫 Connect With Me
+
+* GitHub: Sankanch1
+
+⭐ Thanks for visiting my profile!

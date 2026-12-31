@@ -1,5 +1,11 @@
 Hi there! 👋 I’m Sania A Kanchi
 
+<p align="center">
+
+  <img src="animated-banner.gif" width="100%">
+
+</p>
+
 🎓 BE Computer Science Engineering Student
 
 💻 Aspiring Software Developer

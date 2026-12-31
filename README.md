@@ -67,3 +67,8 @@ Hi there! 👋 I’m Sania A Kanchi
 
 ![](https://komarev.com/ghpvc/?username=Sankanch1&color=blue&style=for-the-badge)
 
+
+## 🚀 My GitHub Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+

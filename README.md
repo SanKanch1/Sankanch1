@@ -34,6 +34,13 @@ Hi there! 👋 I’m Sania A Kanchi
 * Improve my programming skills.
 * Build real-world projects.
 * Contribute to open-source projects.
+
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF00FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sania+A+Kanchi;BE+Computer+Science+Student;Aspiring+Software+Developer;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
+
+</div>
 * Become a skilled software developer.
 
 📫 Connect With Me

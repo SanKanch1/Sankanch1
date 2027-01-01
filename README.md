@@ -72,3 +72,10 @@ Hi there! 👋 I’m Sania A Kanchi
 
 ![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
 
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sania+A+Kanchi;BE+Computer+Science+Student;Aspiring+Software+Developer;Learning+Java+%7C+Python+%7C+Web+Development)](https://git.io/typing-svg)
+
+</div>
+

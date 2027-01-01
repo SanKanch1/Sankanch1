@@ -1,4 +1,4 @@
-![GitHub Banner](github-banner.png.png)
+![GitHub Banner] (github-banner.png.png)
 
 Hi there! 👋 I’m Sania A Kanchi
 
@@ -12,6 +12,34 @@ Hi there! 👋 I’m Sania A Kanchi
 
 💻 Aspiring Software Developer
 
+
+## 🌟 About Me
+
+- 🎓 BE Computer Science Engineering Student
+- 💻 Interested in Software Development
+- 🌱 Currently learning Java and Web Development
+- 🚀 Love building new projects
+
+## 💻 Technical Skills
+
+![C](https://img.shields.io/badge/C-blue)
+![Java](https://img.shields.io/badge/Java-orange)
+![Python](https://img.shields.io/badge/Python-yellow)
+![HTML](https://img.shields.io/badge/HTML-orange)
+![CSS](https://img.shields.io/badge/CSS-blue)
+![PHP](https://img.shields.io/badge/PHP-purple)
+![MySQL](https://img.shields.io/badge/MySQL-blue)
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies.
+- Become a Software Developer.
+
+## 📫 Connect With Me
+
+- GitHub: [Sankanch1](https://github.com/Sankanch1)
 🌱 About Me
 
 * Currently pursuing BE in Computer Science Engineering.
